@@ -14,9 +14,9 @@
 
 We establish a chart-local smooth-toric Farkas-dual criterion proving $`\kappa(\widetilde{T}) = -\infty`$ for cyclic quotient threefolds $`T = X_m^3 / \ker(\chi_T)`$ of Fermat threefolds, valid for all positive pluricanonical powers $`n \ge 1`$ and all arbitrary (non-monomial) rational functions. Combining this criterion with the Shioda–Katsura broken join $`\psi : X_m^3 \times X_m^3 \dashrightarrow X_m^6`$, the unconditional threefold Minimal Model Program and Abundance Theorem (Miyaoka 1987/1988, Mori 1988, Kawamata 1992), Bloch–Srinivas decomposition of the diagonal (1983), and the Lefschetz $`(1,1)`$ theorem on a product of curves, we prove algebraicity of the three remaining open Fermat sixfold Hodge classes of degree $`< 65`$:
 
-$$
+```math
 \xi_{44} \text{ on } X_{44}^6, \qquad \xi_{51} \text{ on } X_{102}^6, \qquad \xi_{52} \text{ on } X_{52}^6.
-$$
+```
 
 Combined with Miranda–Movasati–Rufino–Villaflor (`arXiv:2609.27301v2`, Thm. 1.1 & Thm. 4.4), Kang's fourfold theorem (2016, Cor. 3.2), and verbatim $`\mathbb{Z}`$-Smith Normal Form verification of $`\mathcal{T}_d = B_d/(D_d+S_d)`$ across all $`61`$ degrees $`4 \le d \le 64`$, this completes the Hodge Conjecture for every Fermat variety $`X_d^{2n}`$ and weighted Fermat variety $`X_m^{2n}`$ of arbitrary dimension $`2n`$ and degree $`d = \mathrm{lcm}(m) < 65`$, as well as infinite prime-power families including $`d \in \{88, 102, 104, 132, 156, 176, 208, 210\}`$. We also construct explicit zero-MMP conic-bundle and cubic-surface models for three of the six factors, give self-contained Double-Farkas proofs of $`\xi_{35}`$ and $`\xi_{57}`$, and establish a sharp phase-transition obstruction at $`d = 65`$ (`0 / 12,733,200` abelian threefold pairs across $`21`$ open levels $`68 \le d \le 408`$; `0 / 490` rational-surface fivefold splits; `0 / 5,920` non-abelian $`S_2/S_3/S_5`$ quotients).
 
@@ -28,19 +28,19 @@ Let $`X_d^{2n} : x_0^d + \cdots + x_{2n+1}^d = 0 \subset \mathbb{P}^{2n+1}_{\mat
 
 Miranda–Movasati–Rufino–Villaflor (`arXiv:2609.27301v2`, Thm. 1.1 & Thm. 4.4) proved the Hodge Conjecture for every Fermat and weighted Fermat variety of degree $`d < 65`$ except $`d \in \{44, 51, 52\}`$, reducing arbitrary dimensions, weighted quotients, and prime-power multiples to three primitive order-$`2`$ sixfold generators:
 
-$$
+```math
 \begin{aligned}
 \xi_{44} &= (1, 5, 13, 22, 24, 33, 37, 41) \in \mathfrak{B}_{44}^6 \quad (\text{on } X_{44}^6), \\
 \xi_{51} &= (1, 7, 51, 55, 57, 68, 78, 91) \in \mathfrak{B}_{102}^6 \quad (\text{on } X_{102}^6), \\
 \xi_{52} &= (1, 5, 9, 26, 33, 37, 48, 49) \in \mathfrak{B}_{52}^6 \quad (\text{on } X_{52}^6).
 \end{aligned}
-$$
+```
 
 **Theorem 1.1 (Main Theorem).** *The Hodge eigenspaces $`V(\xi_{44}) \subset H^{3,3}(X_{44}^6,\mathbb{C})`$, $`V(\xi_{51}) \subset H^{3,3}(X_{102}^6,\mathbb{C})`$, and $`V(\xi_{52}) \subset H^{3,3}(X_{52}^6,\mathbb{C})`$ are algebraic. Consequently, combining with Miranda–Movasati–Rufino–Villaflor (`arXiv:2609.27301v2`, Thm. 1.1, Cor. 2.1, Rem. 2.2, Thm. 4.1–4.4), Aoki (1983, 1987), and Kang (2016, Cor. 3.2), the Hodge Conjecture holds for every Fermat variety $`X_d^{2n}`$ and weighted Fermat variety $`X_m^{2n}`$ of arbitrary dimension $`2n`$ and degree $`d = \mathrm{lcm}(m) < 65`$, as well as for the infinite prime-power families*
 
-$$
+```math
 d = 2^\alpha 11^\beta,\quad 2^\alpha 13^\beta,\quad 2^\alpha 3^\beta 11^\gamma,\quad 2^\alpha 3^\beta 13^\gamma,\quad 2^{e_0} 3^\alpha 17^\beta \quad (e_0 \in \{0,1\},\; \alpha,\beta,\gamma \ge 0).
-$$
+```
 
 *Attribution & Literature Check (Dec. 26, 2026):* Arbitrary dimensions, weighted quotients, and prime-power propagation are inherited verbatim from `arXiv:2609.27301v2` and Kang (2016, Cor. 3.2); our new result is the algebraicity of $`\xi_{44}, \xi_{51}, \xi_{52}`$ (plus independent Double-Farkas proofs of $`\xi_{35}, \xi_{57}`$). A live `arXiv` (`math.AG` / `math.NT`) audit on Dec. 26, 2026 confirms `arXiv:2609.27301v2` (Sept. 26), Jumagulov `2608.18134v1` (odd fourfolds $`\le 199`$), and Pastrana–Villaflor `2611.29763v2` (Klein hypersurfaces, Dec. 17) leave $`d \in \{44, 51, 52\}`$ open.
 
@@ -50,24 +50,24 @@ $$
 
 Fix $`\zeta \in \mathbb{C}^\times`$ with $`\zeta^m = -1`$. The Shioda–Katsura degree-$`m`$ rational map
 
-$$
+```math
 \psi : X_m^3 \times X_m^3 \dashrightarrow X_m^6, \qquad ([x_0:\cdots:x_3:u],\, [y_0:\cdots:y_3:v]) \longmapsto [vx_0:\cdots:vx_3 : \zeta u y_0:\cdots:\zeta u y_3]
-$$
+```
 
 resolves on $`Y = \mathrm{Bl}_Z(X_m^3 \times X_m^3)`$ ($`Z = \{u=v=0\} \cong X_m^2 \times X_m^2`$) to a generically finite morphism $`\widetilde{\psi} : Y \to X_m^6`$ of degree $`m`$.
 
 **Proposition 2.1 (Equivariant Broken-Join Descent).** *Let $`\xi = (a_0,\dots,a_7)`$ be a Hodge $`8`$-tuple mod $`m`$ with non-zero bridge $`u_1 := -\sum_{i=0}^3 a_i \not\equiv 0 \pmod m`$, $`u_2 := m - u_1`$. Set $`T_1 = (a_0,a_1,a_2,a_3,u_1)`$, $`T_2 = (a_4,a_5,a_6,a_7,u_2)`$, and let $`\rho_i : \widetilde{T}_i \to T_i = X_m^3 / \ker(\chi_{T_i})`$ be smooth $`\mu_m`$-equivariant projective resolutions. If both $`\widetilde{T}_1`$ and $`\widetilde{T}_2`$ are uniruled, then $`V(\xi)`$ is algebraic.*
 
 *Proof.*
-1. **$`\mu_m^5 \times \mu_m^5`$-Equivariance & Non-Vanishing:** Under $`g_1=(\lambda_0,\dots,\lambda_3,\rho)`$ and $`g_2=(\lambda_4,\dots,\lambda_7,\sigma)`$, $`\psi^*(\chi_\xi) = \chi(u_1,\zeta)\,\chi_{T_1}(g_1)\chi_{T_2}(g_2)`$ with $`\chi(u_1,\zeta) \neq 0`$. Since $`\widetilde{\psi}_* \circ \widetilde{\psi}^* = m\cdot \mathrm{id}`$, $`\widetilde{\psi}^*`$ is injective on $`V(\xi)`$. Because $`u_1 \not\equiv 0 \pmod m`$, the blowup summand $`H^4(Z)(-1)`$ has trivial $`(\rho,\sigma)`$-action and zero $`(\chi_{T_1}\boxtimes\chi_{T_2})`$-eigenspace. By Künneth + Lefschetz hyperplane, $`\widetilde{\psi}^* : V(\xi) \xrightarrow{\sim} V(T_1) \otimes V(T_2) \subset H^3(X_m^3,\mathbb{C})^{\otimes 2}`$ is an isomorphism (independently checked via exact Frobenius Jacobi sums $`J(T_1)J(T_2)=\pm J(\xi)`$ over $`\mathbb{F}_{89}`$, $`\mathbb{F}_{307}`$, $`\mathbb{F}_{53}`$).
+1. **$`\mu_m^5 \times \mu_m^5`$-Equivariance & Non-Vanishing:** Under $`g_1=(\lambda_0,\dots,\lambda_3,\rho)`$ and $`g_2=(\lambda_4,\dots,\lambda_7,\sigma)`$, $`\psi^{\ast}(\chi_\xi) = \chi(u_1,\zeta)\,\chi_{T_1}(g_1)\chi_{T_2}(g_2)`$ with $`\chi(u_1,\zeta) \neq 0`$. Since $`\widetilde{\psi}_* \circ \widetilde{\psi}^{\ast} = m\cdot \mathrm{id}`$, $`\widetilde{\psi}^{\ast}`$ is injective on $`V(\xi)`$. Because $`u_1 \not\equiv 0 \pmod m`$, the blowup summand $`H^4(Z)(-1)`$ has trivial $`(\rho,\sigma)`$-action and zero $`(\chi_{T_1}\boxtimes\chi_{T_2})`$-eigenspace. By Künneth + Lefschetz hyperplane, $`\widetilde{\psi}^{\ast} : V(\xi) \xrightarrow{\sim} V(T_1) \otimes V(T_2) \subset H^3(X_m^3,\mathbb{C})^{\otimes 2}`$ is an isomorphism (independently checked via exact Frobenius Jacobi sums $`J(T_1)J(T_2)=\pm J(\xi)`$ over $`\mathbb{F}_{89}`$, $`\mathbb{F}_{307}`$, $`\mathbb{F}_{53}`$).
 2. **Resolution Transfer:** Resolving $`X_m^3 \dashrightarrow \widetilde{T}_i`$ via a smooth blowup $`\mathrm{bl}_i : \widetilde{X}_m^3 \to X_m^3`$ and generically finite morphism $`\widetilde{\pi}_i : \widetilde{X}_m^3 \to \widetilde{T}_i`$, the composite
    
-$$
-H^3(X_m^3,\mathbb{Q})^{K_i} = H^3(T_i,\mathbb{Q}) \xrightarrow{\rho_i^*} H^3(\widetilde{T}_i,\mathbb{Q}) \xrightarrow{\widetilde{\pi}_i^*} H^3(\widetilde{X}_m^3,\mathbb{Q}) \xrightarrow{\mathrm{bl}_{i,*}} H^3(X_m^3,\mathbb{Q})
-$$
+```math
+H^3(X_m^3,\mathbb{Q})^{K_i} = H^3(T_i,\mathbb{Q}) \xrightarrow{\rho_i^{\ast}} H^3(\widetilde{T}_i,\mathbb{Q}) \xrightarrow{\widetilde{\pi}_i^{\ast}} H^3(\widetilde{X}_m^3,\mathbb{Q}) \xrightarrow{\mathrm{bl}_{i,\ast}} H^3(X_m^3,\mathbb{Q})
+```
 
-   equals the natural inclusion ($`T_i`$ has only finite quotient singularities). Hence $`\rho_i^*`$ injects $`V(T_i)`$ into $`H^3(\widetilde{T}_i,\mathbb{C})`$ and $`\mathrm{bl}_{i,*} \circ \widetilde{\pi}_i^*`$ transfers algebraic cycles back to $`X_m^3`$.
-3. **Curve Correspondences & Lefschetz $`(1,1)`$:** Since $`\widetilde{T}_i`$ is uniruled, $`\mathrm{CH}_0(\widetilde{T}_i)`$ is supported on a smooth hyperplane section $`H_i \subset \widetilde{T}_i`$. By Bloch–Srinivas (1983, Thm. 1; Voisin Vol. II, Cor. 10.19), $`N\Delta_{\widetilde{T}_i} = \Gamma_{i,1} + \Gamma_{i,2}`$ with $`\Gamma_{i,1}`$ on $`\widetilde{T}_i \times H_i`$ and $`\Gamma_{i,2}`$ on $`D_i \times \widetilde{T}_i`$. Choosing smooth ample curves $`C_{i,1} \subset H_i`$ and $`C_{i,2} \subset \widetilde{D}_i`$, Hard Lefschetz + Lefschetz hyperplane + Poincaré complete reducibility yield a smooth curve $`C_i = C_{i,1} \sqcup C_{i,2}`$ and algebraic correspondence $`\Gamma_i \in \mathrm{CH}^2(C_i \times \widetilde{T}_i)_{\mathbb{Q}}`$ with **surjective** pushforward $`\Gamma_{i,*} : H^1(C_i,\mathbb{Q})(-1) \twoheadrightarrow H^3(\widetilde{T}_i,\mathbb{Q})`$. By semisimplicity of polarized $`\mathbb{Q}`$-Hodge structures, the $`(3,3)`$ orbit $`\bigoplus_t \rho_1^*V(tT_1)\otimes\rho_2^*V(tT_2)`$ lifts to a $`(1,1)`$ class in $`H^2(C_1 \times C_2,\mathbb{Q})`$, which is algebraic by Lefschetz $`(1,1)`$ on $`C_1 \times C_2`$. Pushing forward via $`(\Gamma_1 \times \Gamma_2)_*`$, $`(\mathrm{bl}_1\times\mathrm{bl}_2)_*\circ(\widetilde{\pi}_1\times\widetilde{\pi}_2)^*`$, and $`\widetilde{\psi}_*`$ produces an algebraic $`3`$-cycle in $`\mathrm{CH}^3(X_m^6)_{\mathbb{Q}}`$ realizing $`V(\xi)`$. $`\square`$
+   equals the natural inclusion ($`T_i`$ has only finite quotient singularities). Hence $`\rho_i^{\ast}`$ injects $`V(T_i)`$ into $`H^3(\widetilde{T}_i,\mathbb{C})`$ and $`\mathrm{bl}_{i,*} \circ \widetilde{\pi}_i^{\ast}`$ transfers algebraic cycles back to $`X_m^3`$.
+3. **Curve Correspondences & Lefschetz $`(1,1)`$:** Since $`\widetilde{T}_i`$ is uniruled, $`\mathrm{CH}_0(\widetilde{T}_i)`$ is supported on a smooth hyperplane section $`H_i \subset \widetilde{T}_i`$. By Bloch–Srinivas (1983, Thm. 1; Voisin Vol. II, Cor. 10.19), $`N\Delta_{\widetilde{T}_i} = \Gamma_{i,1} + \Gamma_{i,2}`$ with $`\Gamma_{i,1}`$ on $`\widetilde{T}_i \times H_i`$ and $`\Gamma_{i,2}`$ on $`D_i \times \widetilde{T}_i`$. Choosing smooth ample curves $`C_{i,1} \subset H_i`$ and $`C_{i,2} \subset \widetilde{D}_i`$, Hard Lefschetz + Lefschetz hyperplane + Poincaré complete reducibility yield a smooth curve $`C_i = C_{i,1} \sqcup C_{i,2}`$ and algebraic correspondence $`\Gamma_i \in \mathrm{CH}^2(C_i \times \widetilde{T}_i)_{\mathbb{Q}}`$ with **surjective** pushforward $`\Gamma_{i,*} : H^1(C_i,\mathbb{Q})(-1) \twoheadrightarrow H^3(\widetilde{T}_i,\mathbb{Q})`$. By semisimplicity of polarized $`\mathbb{Q}`$-Hodge structures, the $`(3,3)`$ orbit $`\bigoplus_t \rho_1^{\ast}V(tT_1)\otimes\rho_2^{\ast}V(tT_2)`$ lifts to a $`(1,1)`$ class in $`H^2(C_1 \times C_2,\mathbb{Q})`$, which is algebraic by Lefschetz $`(1,1)`$ on $`C_1 \times C_2`$. Pushing forward via $`(\Gamma_1 \times \Gamma_2)_*`$, $`(\mathrm{bl}_1\times\mathrm{bl}_2)_*\circ(\widetilde{\pi}_1\times\widetilde{\pi}_2)^{\ast}`$, and $`\widetilde{\psi}_*`$ produces an algebraic $`3`$-cycle in $`\mathrm{CH}^3(X_m^6)_{\mathbb{Q}}`$ realizing $`V(\xi)`$. $`\square`$
 
 ---
 
@@ -81,9 +81,9 @@ Writing $`X_i = x_i^m`$, $`T = X_m^3 / \ker(\chi_a)`$ is birational to the $`\mu
 
 *Suppose there exist rational weights $`\lambda_{S,v} \ge 0`$, $`\mu_i \ge 0`$ such that identically on $`\mathbb{Q}^5`$,*
 
-$$
+```math
 \sum_{(S,v)\in\mathcal{R}_r} \lambda_{S,v}\sum_{s\in S} v_s y_s + \sum_{i=0}^4 \mu_i y_i = \sum_{i=0}^4 y_i, \qquad R := \sum_{(S,v)\in\mathcal{R}_r}\lambda_{S,v} + \sum_{i=0}^4 \mu_i \frac{\gcd(a_i,m)}{m} > 1.
-$$
+```
 
 *Then $`P_n(\widetilde{T}) = h^0(\widetilde{T}, nK_{\widetilde{T}}) = 0`$ for **every** integer $`n \ge 1`$ ($`\kappa(\widetilde{T}) = -\infty`$), and hence $`\widetilde{T}`$ is uniruled.*
 
@@ -92,12 +92,12 @@ $$
 - **Step 2 (Exact sheet degree $`1`$, zero non-monomial cancellation, all $`n \ge 1`$):** Fix $`(S,v) \in \mathcal{R}_r`$ and set $`X_{j_0} = 1`$ for some $`j_0 \notin S \cup \{r\}`$. Near a generic point of $`\bigcap_{s\in S} L_s`$, the cover splits into $`g_S`$ disjoint analytic sheets parametrized by $`X_{s_a} = w^{v_a}\prod_b t_b^{u^{(b)}_a}`$, $`z = \zeta_{g_S}^\beta w^{(v\cdot a_S)/m}\prod_b t_b^{(u^{(b)}\cdot a_S)/m}\Upsilon^{1/m}`$. The kernel $`K_{U_v}=(U_v^{-1}\mathbb{Z}^{d_S})/\mathbb{Z}^{d_S}`$ of order $`m/g_S`$ acts faithfully on $`z`$, so $`\phi_{S,v}`$ is biholomorphic (degree $`1`$, unramified along $`w=0`$) onto each sheet. (Equivalently, even for a non-primitive ray $`v = g\cdot v_{\mathrm{prim}}`$ such as $`(4,2)=2(2,1)`$ on $`\xi_{51}T_2`$, $`m \mid g(v_{\mathrm{prim}}\cdot a)`$ implies $`e_{v_{\mathrm{prim}}} \mid g`$, so Hurwitz along the primitive ray gives $`v_{\mathrm{prim}}\cdot y \ge 1/e_{v_{\mathrm{prim}}} \implies v\cdot y \ge g/e_{v_{\mathrm{prim}}} \ge 1`$; formally certified in `non_primitive_ray_scaling`.)
   Since $`r \notin S`$ and $`|S| \le 3`$, $`X_r = -L_0 - O(w)`$ has $`w`$-order $`0`$. Because $`\det U_v \neq 0`$, the exponent map $`d \mapsto (U_v^T d_S, d_{\mathrm{free}})`$ is **injective**, so distinct monomials of $`f`$ map to distinct Laurent monomials in $`(w, t, X_{\mathrm{free}})`$ and cannot cancel:
   
-$$
-\mathrm{ord}_{w=0}(\phi_{S,v}^* f) = \min_{c_d \neq 0} \sum_{s\in S} v_s d_s.
-$$
+```math
+\mathrm{ord}_{w=0}(\phi_{S,v}^{\ast} f) = \min_{c_d \neq 0} \sum_{s\in S} v_s d_s.
+```
 
   By properness of $`\rho : \widetilde{T} \to T`$ (valuative criterion, Hartshorne Thm. II.4.7), $`\phi_{S,v}`$ extends across $`\{w=0\}`$ generically, forcing $`\min_{c_d \neq 0}\sum_{s\in S} v_s d_s + \frac{1}{m}\sum_{s\in S} v_s m_s \ge n`$.
-- **Step 3 (Single-monomial Farkas contradiction):** Pick **any one** $`d^* \in \mathrm{supp}(f)`$ ($`d_r^*:=0`$) and set $`y_i := (m_i + m d_i^*)/(mn) \in \mathbb{Q}`$. Then $`\sum_{i=0}^4 y_i = 1`$, $`y_i \ge \gcd(a_i,m)/m`$, and $`\sum_{s\in S} v_s y_s \ge \frac{1}{n}\bigl(\min_{d\in\mathrm{supp}(f)} v\cdot d + \frac{1}{m}v\cdot m_S\bigr) \ge 1`$ holds **simultaneously for every $`(S,v) \in \mathcal{R}_r`$**. Summing with $`(\lambda_{S,v}, \mu_i) \ge 0`$ gives $`1 = \sum y_i \ge R > 1`$, contradiction. Thus $`\kappa(\widetilde{T}) = -\infty`$; by threefold MMP + Abundance (Miyaoka 1987/1988, Mori 1988, Kawamata 1992), $`\widetilde{T}`$ is uniruled. $`\square`$
+- **Step 3 (Single-monomial Farkas contradiction):** Pick **any one** $`d^{\ast} \in \mathrm{supp}(f)`$ ($`d_r^{\ast}:=0`$) and set $`y_i := (m_i + m d_i^{\ast})/(mn) \in \mathbb{Q}`$. Then $`\sum_{i=0}^4 y_i = 1`$, $`y_i \ge \gcd(a_i,m)/m`$, and $`\sum_{s\in S} v_s y_s \ge \frac{1}{n}\bigl(\min_{d\in\mathrm{supp}(f)} v\cdot d + \frac{1}{m}v\cdot m_S\bigr) \ge 1`$ holds **simultaneously for every $`(S,v) \in \mathcal{R}_r`$**. Summing with $`(\lambda_{S,v}, \mu_i) \ge 0`$ gives $`1 = \sum y_i \ge R > 1`$, contradiction. Thus $`\kappa(\widetilde{T}) = -\infty`$; by threefold MMP + Abundance (Miyaoka 1987/1988, Mori 1988, Kawamata 1992), $`\widetilde{T}`$ is uniruled. $`\square`$
 
 ---
 
