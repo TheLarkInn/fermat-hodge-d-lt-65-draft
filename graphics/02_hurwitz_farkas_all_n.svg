@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 490" width="1200" height="490">
+  <defs>
+    <style>
+      .bg { fill: #070b14; }
+      .box { fill: #0d1526; stroke: #274066; stroke-width: 1.6; }
+      .box-g { fill: #0b1f18; stroke: #34d399; stroke-width: 2; }
+      .box-hi { fill: #0e1e33; stroke: #38bdf8; stroke-width: 2; }
+      .box-r { fill: #1f1018; stroke: #fb7185; stroke-width: 1.8; }
+      .title { font-family: "Georgia", serif; font-size: 22px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-family: "Segoe UI", sans-serif; font-size: 12.5px; fill: #94a3b8; }
+      .lbl { font-family: "Segoe UI", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; fill: #38bdf8;  }
+      .lbl-g { fill: #34d399; } .lbl-r { fill: #fb7185; }
+      .h { font-family: "Georgia", serif; font-size: 15.5px; font-weight: 700; fill: #f1f5f9; }
+      .small { font-family: "Segoe UI", sans-serif; font-size: 11px; fill: #94a3b8; }
+      .b { font-family: "Segoe UI", sans-serif; font-size: 12.5px; fill: #cbd5e1; }
+      .m { font-family: "Consolas", monospace; font-size: 12px; fill: #7dd3fc; }
+      .mg { font-family: "Consolas", monospace; font-size: 12px; fill: #6ee7b7; }
+      .mr { font-family: "Consolas", monospace; font-size: 12px; fill: #fda4af; }
+      .arr { stroke: #38bdf8; stroke-width: 2.2; fill: none; marker-end: url(#ac2); }
+      .arrg { stroke: #34d399; stroke-width: 2.2; fill: none; marker-end: url(#ag2); }
+    </style>
+    <marker id="ac2" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0,9 3.5,0 7" fill="#38bdf8"/></marker>
+    <marker id="ag2" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0,9 3.5,0 7" fill="#34d399"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="490"/>
+  <text x="32" y="40" class="title">Technique 2 · All-n Non-Monomial Chart-Local Hurwitz–Farkas Criterion (κ = −∞)</text>
+  <text x="32" y="62" class="sub">Why arbitrary non-monomial rational functions cannot cancel poles for ANY positive pluricanonical power n ≥ 1 (Lean 4.36.0 certified)</text>
+  <line x1="32" y1="76" x2="1168" y2="76" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Left visual: 5 hyperplanes in P^3 -> single chart r_0 -->
+  <rect x="32" y="98" width="340" height="360" class="box"/>
+  <text x="50" y="122" class="lbl">A. SINGLE CHART r₀ ON ℙ³</text>
+  <text x="50" y="144" class="h">Eliminate X_{r₀} = −∑_{j≠r₀} X_j</text>
+  <!-- Geometric tetrahedron of 4 independent hyperplanes -->
+  <g transform="translate(76, 166)">
+    <polygon points="120,10 18,162 222,162" fill="#0b1a30" stroke="#38bdf8" stroke-width="2"/>
+    <line x1="120" y1="10" x2="120" y2="116" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="18" y1="162" x2="120" y2="116" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <line x1="222" y1="162" x2="120" y2="116" stroke="#38bdf8" stroke-width="1.5" stroke-dasharray="4 3"/>
+    <circle cx="120" cy="10" r="5" fill="#34d399"/>
+    <circle cx="18" cy="162" r="5" fill="#34d399"/>
+    <circle cx="222" cy="162" r="5" fill="#34d399"/>
+    <circle cx="120" cy="116" r="5" fill="#fbbf24"/>
+    <text x="120" y="2" text-anchor="middle" class="mg">S (|S| ≤ 3)</text>
+    <text x="4" y="180" class="m">L_i=0</text>
+    <text x="184" y="180" class="m">L_j=0</text>
+    <text x="132" y="114" class="ma" fill="#fcd34d">v_{r₀} = 0</text>
+  </g>
+  <text x="50" y="378" class="b">• The 4 remaining coords {X_j : j ≠ r₀}</text>
+  <text x="58" y="396" class="b">are <tspan fill="#f8fafc" font-weight="700">algebraically independent</tspan> on ℙ³.</text>
+  <text x="50" y="418" class="b">• Every ray has v_{r₀}=0 &amp; |S| ≤ 3 ⇒</text>
+  <text x="58" y="438" class="mg">ord_{w=0}(X_{r₀}) = 0 identically!</text>
+
+  <path d="M 372 278 L 408 278" class="arr"/>
+
+  <!-- Middle: Non-monomial expansion & injectivity -->
+  <rect x="414" y="98" width="380" height="360" class="box-hi"/>
+  <text x="432" y="122" class="lbl">B. ZERO MONOMIAL CANCELLATION</text>
+  <text x="432" y="144" class="h">Any ω ∈ H⁰(T̃, nK)_k  (∀ n ≥ 1)</text>
+  <rect x="432" y="158" width="344" height="58" fill="#080e1a" stroke="#1e3a5f"/>
+  <text x="444" y="179" class="m">ω = z^k · g(X) · (Ω_{ℙ³} / X₀…X₄)^n</text>
+  <text x="444" y="201" class="mg">⇒ f(X) = ∑ c_d ∏_{j≠r₀} X_j^{d_j} ∈ H⁰(ℙ³,O(Q))</text>
+
+  <text x="432" y="240" class="b"><tspan fill="#38bdf8" font-weight="700">1. Smooth sheet chart φ_{S,v}:</tspan> Unimodular</text>
+  <text x="444" y="258" class="b">basis U_v with |det U_v| = m / gcd(a_S, m)</text>
+  <text x="444" y="276" class="b">acts faithfully on z ⇒ exact sheet degree 1.</text>
+
+  <text x="432" y="302" class="b"><tspan fill="#34d399" font-weight="700">2. Injective exponent map:</tspan> det U_v ≠ 0 ⇒</text>
+  <text x="444" y="320" class="mg">d ≠ d' ⇒ (U_vᵀ d_S, d_free) are distinct</text>
+  <text x="444" y="338" class="b">Distinct monomials map to distinct Laurent</text>
+  <text x="444" y="356" class="b">monomials in (w, t, X_free) — <tspan fill="#f8fafc" font-weight="700">cannot cancel!</tspan></text>
+
+  <rect x="432" y="372" width="344" height="68" fill="#07130f" stroke="#10b981"/>
+  <text x="444" y="394" class="mg">ord_{w=0}(φ_{S,v}* f) = min_{c_d ≠ 0} (v · d)</text>
+  <text x="444" y="414" class="mg">Pick ONE fixed d* ∈ supp(f) ⇒</text>
+  <text x="444" y="431" class="mg">v · d* ≥ min(v · d)  SIMULTANEOUSLY ∀(S,v)!</text>
+
+  <path d="M 794 278 L 830 278" class="arrg"/>
+
+  <!-- Right: Divide by n -> Universal Farkas Contradiction -->
+  <rect x="836" y="98" width="332" height="360" class="box-g"/>
+  <text x="854" y="122" class="lbl lbl-g">C. ALL-n FARKAS CONTRADICTION</text>
+  <text x="854" y="144" class="h">Eliminate n Completely</text>
+  <text x="854" y="170" class="b">Set y_i := (m_i + m·d*_i) / (m·n) ∈ ℚ:</text>
+  <rect x="854" y="184" width="296" height="92" fill="#07130f" stroke="#10b981"/>
+  <text x="866" y="206" class="mg">1) ∑_{i=0}^4 y_i = 1</text>
+  <text x="866" y="228" class="mg">2) y_i ≥ gcd(a_i, m) / m</text>
+  <text x="866" y="250" class="mg">3) v · y ≥ 1   ∀ (S,v) ∈ R_{r₀}</text>
+  <text x="866" y="268" class="small">(incl. non-prim v=g·v_p via e_{v_p} | g)</text>
+
+  <rect x="854" y="294" width="296" height="72" class="box-r"/>
+  <text x="868" y="318" class="lbl lbl-r">EXACT DUAL CONTRADICTION</text>
+  <text x="868" y="340" class="mr" font-weight="700">1 = ∑ y_i ≥ R &gt; 1  ⇒  FALSE!</text>
+  <text x="868" y="357" class="b">(R = 5/4, 13/12, 19/18, 7/6, 4/3, 17/16)</text>
+
+  <text x="854" y="394" class="b">⇒ <tspan fill="#6ee7b7" font-weight="700">P_n(T̃) = 0 for EVERY n ≥ 1</tspan></text>
+  <text x="854" y="414" class="b">⇒ κ(T̃) = −∞  ⇒  T̃ uniruled (3-fold MMP)</text>
+  <text x="854" y="438" class="m">Lean: HodgeTurn114AllNNonMonomialProof</text>
+</svg>

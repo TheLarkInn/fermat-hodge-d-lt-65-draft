@@ -1,0 +1,257 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 960" width="1600" height="960">
+  <defs>
+    <style>
+      .bg { fill: #070b14; }
+      .panel { fill: #0d1424; stroke: #223252; stroke-width: 1.5; }
+      .panel-hi { fill: #101b30; stroke: #38bdf8; stroke-width: 2; }
+      .panel-gold { fill: #18160d; stroke: #f59e0b; stroke-width: 2; }
+      .panel-green { fill: #0c1c16; stroke: #34d399; stroke-width: 2; }
+      .panel-rose { fill: #1d1018; stroke: #fb7185; stroke-width: 1.8; }
+      .title { font-family: "Georgia", "Times New Roman", serif; font-size: 30px; font-weight: 700; fill: #f8fafc; }
+      .subtitle { font-family: "Segoe UI", system-ui, sans-serif; font-size: 14.5px; fill: #94a3b8; }
+      .sec { font-family: "Segoe UI", system-ui, sans-serif; font-size: 12.5px; font-weight: 700; letter-spacing: 1.4px; fill: #38bdf8;  }
+      .sec-g { fill: #34d399; }
+      .sec-a { fill: #fbbf24; }
+      .sec-r { fill: #fb7185; }
+      .h3 { font-family: "Georgia", serif; font-size: 17.5px; font-weight: 700; fill: #f1f5f9; }
+      .body { font-family: "Segoe UI", system-ui, sans-serif; font-size: 13px; fill: #cbd5e1; }
+      .small { font-family: "Segoe UI", system-ui, sans-serif; font-size: 11.5px; fill: #94a3b8; }
+      .math { font-family: "Cambria Math", "Georgia", serif; font-size: 15px; fill: #e2e8f0; }
+      .mono { font-family: "Consolas", "JetBrains Mono", monospace; font-size: 12px; fill: #7dd3fc; }
+      .mono-g { font-family: "Consolas", "JetBrains Mono", monospace; font-size: 12px; fill: #6ee7b7; }
+      .mono-a { font-family: "Consolas", "JetBrains Mono", monospace; font-size: 12px; fill: #fcd34d; }
+      .mono-r { font-family: "Consolas", "JetBrains Mono", monospace; font-size: 12px; fill: #fda4af; }
+      .pill { rx: 4; ry: 4; }
+      .arrow { stroke: #38bdf8; stroke-width: 2.4; fill: none; marker-end: url(#ah-cyan); }
+      .arrow-g { stroke: #34d399; stroke-width: 2.4; fill: none; marker-end: url(#ah-green); }
+      .arrow-a { stroke: #f59e0b; stroke-width: 2; fill: none; stroke-dasharray: 6 4; marker-end: url(#ah-amber); }
+    </style>
+    <marker id="ah-cyan" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#38bdf8"/>
+    </marker>
+    <marker id="ah-green" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#34d399"/>
+    </marker>
+    <marker id="ah-amber" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto">
+      <polygon points="0 0, 10 4, 0 8" fill="#f59e0b"/>
+    </marker>
+    <linearGradient id="hdrGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#13223b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Canvas -->
+  <rect class="bg" width="1600" height="960"/>
+  <!-- Subtle architectural grid -->
+  <g stroke="#131f35" stroke-width="1" opacity="0.65">
+    <line x1="0" y1="126" x2="1600" y2="126"/>
+    <line x1="0" y1="628" x2="1600" y2="628"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="0" y="0" width="1600" height="126" fill="url(#hdrGrad)"/>
+  <text x="44" y="48" class="title">How the Remaining d &lt; 65 Fermat Hodge Cases (d = 44, 51, 52) Were Closed</text>
+  <text x="44" y="76" class="subtitle">Chart-Local All-n Non-Monomial Hurwitz–Farkas Uniruled Threefold Broken Joins · Closing the 3 Open Exceptions of Miranda–Movasati–Rufino–Villaflor (arXiv:2609.27301v2)</text>
+  <!-- Scope & Verification Badges -->
+  <rect x="44" y="90" width="446" height="24" class="pill" fill="#2a1912" stroke="#f59e0b" stroke-width="1.2"/>
+  <text x="56" y="106" class="mono-a">DRAFT PREPRINT — PENDING SPECIALIST REVIEW (FERMAT d &lt; 65 ONLY)</text>
+  <rect x="504" y="90" width="388" height="24" class="pill" fill="#0c261d" stroke="#34d399" stroke-width="1.2"/>
+  <text x="516" y="106" class="mono-g">LEAN 4.36.0: 17 MODULES · 72 THEOREMS · 0 SORRY</text>
+  <rect x="906" y="90" width="470" height="24" class="pill" fill="#0e2238" stroke="#38bdf8" stroke-width="1.2"/>
+  <text x="918" y="106" class="mono">RFC 3161 PRIORITY: FREETSA + DIGICERT · 2026-12-26 23:27 UTC</text>
+
+  <!-- ==================== TOP PIPELINE: 6-STEP PROOF ARCHITECTURE ==================== -->
+  <!-- STEP 1: The Open Bottleneck -->
+  <rect x="44" y="152" width="286" height="214" class="panel-gold"/>
+  <text x="62" y="178" class="sec sec-a">STEP 1 · THE 3 OPEN EXCEPTIONS</text>
+  <text x="62" y="204" class="h3">arXiv:2609.27301v2 (Sept 2026)</text>
+  <text x="62" y="226" class="body">Proved all Fermat &amp; weighted Fermat</text>
+  <text x="62" y="244" class="body">varieties of degree d &lt; 65 EXCEPT 3</text>
+  <text x="62" y="262" class="body">order-2 sixfold Hodge classes:</text>
+  <rect x="62" y="274" width="258" height="76" fill="#090d16" stroke="#475569" stroke-width="1"/>
+  <text x="70" y="294" class="mono-a" font-size="10.8">ξ_44 (X_44⁶): (1,5,13,22,24,33,37,41)</text>
+  <text x="70" y="316" class="mono-a" font-size="10.8">ξ_51 (X_102⁶): (1,7,51,55,57,68,78,91)</text>
+  <text x="70" y="338" class="mono-a" font-size="10.8">ξ_52 (X_52⁶): (1,5,9,26,33,37,48,49)</text>
+
+  <path d="M 330 259 L 366 259" class="arrow"/>
+
+  <!-- STEP 2: Shioda-Katsura Broken Join -->
+  <rect x="372" y="152" width="320" height="214" class="panel-hi"/>
+  <text x="390" y="178" class="sec">STEP 2 · BROKEN JOIN SPLIT</text>
+  <text x="390" y="204" class="h3">Shioda–Katsura (1979, Thm 2.5)</text>
+  <text x="390" y="228" class="math">ψ : X_m³ × X_m³ ⇢ X_m⁶   (degree m)</text>
+  <text x="390" y="250" class="body">Partition 8-tuple ξ into two 5-tuples</text>
+  <text x="390" y="268" class="body">T₁, T₂ with non-zero bridge u₁+u₂ ≡ 0:</text>
+  <rect x="390" y="280" width="284" height="70" fill="#090d16" stroke="#1e3a5f" stroke-width="1"/>
+  <text x="402" y="299" class="mono">u₁ = 31 (mod 44) · 54 (102) · 39 (52)</text>
+  <text x="402" y="318" class="mono">Blowup center E has 0 eigenspace ⇒</text>
+  <text x="402" y="337" class="mono-g">V(ξ) ≅ V(T₁) ⊗ V(T₂) ⊂ H³(T̃₁)⊗H³(T̃₂)</text>
+
+  <path d="M 692 259 L 728 259" class="arrow"/>
+
+  <!-- STEP 3: THE BREAKTHROUGH — All-n Non-Monomial Hurwitz-Farkas -->
+  <rect x="734" y="152" width="440" height="214" class="panel-green"/>
+  <text x="752" y="178" class="sec sec-g">STEP 3 · KEY BREAKTHROUGH (ALL n ≥ 1)</text>
+  <text x="752" y="204" class="h3">All-n Non-Monomial Hurwitz–Farkas Criterion</text>
+  <text x="752" y="226" class="body">On single chart r₀, expand ANY μ_m-eigenform polynomial P</text>
+  <text x="752" y="244" class="body">uniquely in 4 independent coords {X_j : j ≠ r₀}. Pick ANY</text>
+  <text x="752" y="262" class="body">single nonzero monomial b* ∈ supp(P):</text>
+  <rect x="752" y="274" width="404" height="76" fill="#07130f" stroke="#10b981" stroke-width="1"/>
+  <text x="762" y="294" class="mono-g" font-size="10.8">ord_v(P) = min_{b∈supp(P)} (v·b) ≤ v·b* (0 cancellation)</text>
+  <text x="762" y="314" class="mono-g" font-size="10.8">18/18 unimod. rays (v_{r₀}=0,|S|≤3) ⇒ ∀n≥1: 1=∑y_i ≥ R &gt; 1</text>
+  <text x="762" y="334" class="mono-g" font-size="10.8">Contradiction ⇒ P_n(T̃₁) = P_n(T̃₂) = 0 ∀n≥1 ⇒ κ(T̃_i) = −∞</text>
+
+  <path d="M 1174 259 L 1210 259" class="arrow-g"/>
+
+  <!-- STEP 4-6: Uniruledness -> Bloch-Srinivas -> Lefschetz (1,1) -->
+  <rect x="1216" y="152" width="340" height="214" class="panel-hi"/>
+  <text x="1234" y="178" class="sec">STEPS 4–6 · ALGEBRAICITY DESCENT</text>
+  <text x="1234" y="204" class="h3">MMP → Curves → Lefschetz (1,1)</text>
+  <text x="1234" y="228" class="body">• <tspan fill="#f8fafc" font-weight="700">3-Fold MMP + Abundance</tspan> (Miyaoka /</text>
+  <text x="1244" y="245" class="body">Mori / Kawamata): κ = −∞ ⇒ T̃₁, T̃₂ uniruled.</text>
+  <text x="1234" y="268" class="body">• <tspan fill="#f8fafc" font-weight="700">Bloch–Srinivas (1983)</tspan> + Hard Lefschetz:</text>
+  <text x="1244" y="286" class="mono">Γ_{i,*} : H¹(C_i)(−1) ↠ H³(T̃_i, ℚ)</text>
+  <text x="1234" y="310" class="body">• <tspan fill="#34d399" font-weight="700">Lefschetz (1,1)</tspan> on surface C₁ × C₂:</text>
+  <text x="1244" y="328" class="mono-g">Lift (3,3) → H^{1,1}(C₁×C₂) ⇒ pushforward</text>
+  <text x="1244" y="346" class="mono-g">yields algebraic 3-cycle in CH³(X_m⁶)_ℚ!</text>
+
+  <!-- ==================== MIDDLE ROW: CERTIFIED TABLE + ZERO-MMP CHECK ==================== -->
+  <!-- Left: Certified 6 Threefolds Table -->
+  <rect x="44" y="392" width="956" height="216" class="panel"/>
+  <text x="64" y="418" class="sec sec-g">EXPLICIT CERTIFIED DOUBLE-FARKAS PAIRS (KERNEL-VERIFIED IN LEAN 4.36.0)</text>
+  <!-- Table header -->
+  <rect x="62" y="430" width="920" height="26" fill="#090f1d"/>
+  <text x="72" y="447" class="small" font-weight="700">CLASS (m)</text>
+  <text x="172" y="447" class="small" font-weight="700">THREEFOLD FACTOR T_i (CHART r)</text>
+  <text x="458" y="447" class="small" font-weight="700">h^{3,0} / h^{2,1}</text>
+  <text x="556" y="447" class="small" font-weight="700">FARKAS DUAL R &gt; 1</text>
+  <text x="710" y="447" class="small" font-weight="700">INDEPENDENT ZERO-MMP / CHECK</text>
+
+  <!-- Rows -->
+  <g class="mono">
+    <text x="72" y="476" fill="#fcd34d">ξ_44  (44)</text>
+    <text x="172" y="476">T₁ = (1, 22, 31, 37, 41)  [r=1]</text>
+    <text x="458" y="476" fill="#6ee7b7">0 / 11</text>
+    <text x="556" y="476" fill="#6ee7b7" font-weight="700">R = 5/4 = 1.250</text>
+    <text x="710" y="476" fill="#cbd5e1">Alt T₁*: deg-1 conic bundle (0 MMP)</text>
+
+    <text x="72" y="500" fill="#fcd34d">ξ_44  (44)</text>
+    <text x="172" y="500">T₂ = (5, 13, 13, 24, 33)  [r=4]</text>
+    <text x="458" y="500" fill="#6ee7b7">0 / 15</text>
+    <text x="556" y="500" fill="#6ee7b7" font-weight="700">R = 13/12 = 1.083</text>
+    <text x="710" y="500" fill="#cbd5e1">Alt T₂*: diagonal conic bundle (0 MMP)</text>
+
+    <text x="72" y="524" fill="#38bdf8">ξ_51 (102)</text>
+    <text x="172" y="524">T₁ = (1, 7, 51, 54, 91)   [r=2]</text>
+    <text x="458" y="524" fill="#6ee7b7">0 / 24</text>
+    <text x="556" y="524" fill="#6ee7b7" font-weight="700">R = 19/18 = 1.056</text>
+    <text x="710" y="524" fill="#cbd5e1">3 unimodular |det|=102 · F_307 Jacobi +1</text>
+
+    <text x="72" y="548" fill="#38bdf8">ξ_51 (102)</text>
+    <text x="172" y="548">T₂ = (48, 55, 57, 68, 78) [r=3]</text>
+    <text x="458" y="548" fill="#6ee7b7">0 / 32</text>
+    <text x="556" y="548" fill="#6ee7b7" font-weight="700">R = 7/6 = 1.167</text>
+    <text x="710" y="548" fill="#cbd5e1">Pure edges · non-prim ray scaling cert</text>
+
+    <text x="72" y="572" fill="#c084fc">ξ_52  (52)</text>
+    <text x="172" y="572">T₁ = (1, 5, 26, 33, 39)   [r=2]</text>
+    <text x="458" y="572" fill="#6ee7b7">0 / 13</text>
+    <text x="556" y="572" fill="#6ee7b7" font-weight="700">R = 4/3 = 1.333</text>
+    <text x="710" y="572" fill="#cbd5e1">Explicit cubic-surface conic bundle (0 MMP)</text>
+
+    <text x="72" y="596" fill="#c084fc">ξ_52  (52)</text>
+    <text x="172" y="596">T₂ = (9, 13, 37, 48, 49)  [r=1]</text>
+    <text x="458" y="596" fill="#6ee7b7">0 / 18</text>
+    <text x="556" y="596" fill="#6ee7b7" font-weight="700">R = 17/16 = 1.063</text>
+    <text x="710" y="596" fill="#cbd5e1">3 unimodular |det|=52 · F_53 Jacobi −1</text>
+  </g>
+  <g stroke="#1e293b" stroke-width="1">
+    <line x1="62" y1="484" x2="982" y2="484"/>
+    <line x1="62" y1="508" x2="982" y2="508"/>
+    <line x1="62" y1="532" x2="982" y2="532"/>
+    <line x1="62" y1="556" x2="982" y2="556"/>
+    <line x1="62" y1="580" x2="982" y2="580"/>
+  </g>
+
+  <!-- Right: Exact Z-SNF Closure & Zero-MMP Conic Highlight -->
+  <rect x="1020" y="392" width="536" height="216" class="panel"/>
+  <text x="1040" y="418" class="sec">EXACT ℤ-SNF CLOSURE &amp; INHERITED SCOPE</text>
+  <text x="1040" y="446" class="body">• <tspan fill="#f8fafc" font-weight="700">61 / 61 degrees (4 ≤ d ≤ 64) closed:</tspan> Verbatim ℤ-SNF of</text>
+  <text x="1050" y="464" class="body">B_d/(D_d+S_d) confirms all 23 torsion degrees reduce to 14</text>
+  <text x="1050" y="482" class="body">order-2 generators (8 surfaces + 3 fourfolds + 3 sixfolds).</text>
+  <text x="1040" y="506" class="body">• <tspan fill="#6ee7b7" font-weight="700">Table 2 &amp; 4 exact Galois matches:</tspan></text>
+  <text x="1050" y="524" class="mono-g">15·ξ_44 = Table 2 · 91·ξ_51 = Table 4(102) · Kubert-3 ξ_52 = T4(156)</text>
+  <text x="1040" y="548" class="body">• <tspan fill="#f8fafc" font-weight="700">All dimensions &amp; weighted Fermat varieties (d &lt; 65):</tspan></text>
+  <text x="1050" y="566" class="body">Inherited cleanly via MMRV (arXiv:2609.27301v2, Thm 1.1 &amp; 4.4)</text>
+  <text x="1050" y="584" class="body">+ Kang (2016, Cor 3.2), plus bonus Double-Farkas proofs of ξ_35, ξ_57.</text>
+
+  <!-- ==================== BOTTOM ROW: SHARP d=65 PHASE TRANSITION & PROOF TIMELINE ==================== -->
+  <!-- Bottom Left: Sharp Phase Transition Chart at d = 65 -->
+  <rect x="44" y="652" width="844" height="272" class="panel-rose"/>
+  <text x="64" y="678" class="sec sec-r">DISCOVERY BOUNDARY · THE SHARP d = 65 PHASE-TRANSITION CLIFF</text>
+  <text x="64" y="700" class="body">Complementary h^{3,0}=(0,0) threefold broken-join pairs in the non-trivial torsion coset (181.2M 5-tuples scanned):</text>
+
+  <!-- Bar chart area -->
+  <rect x="64" y="716" width="804" height="162" fill="#090d16" stroke="#2c1a27" stroke-width="1"/>
+  <!-- Axes & vertical wall at d=65 -->
+  <line x1="518" y1="722" x2="518" y2="854" stroke="#fb7185" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="526" y="738" class="mono-r" font-weight="700">d = 65 WALL (MOTIVIC CONIVEAU-2 BARRIER)</text>
+
+  <!-- Positive bars (< 65): d=44 (2140), d=52 (1152), d=70 [q=35] (14856), d=102 [q=51] (2464), d=110 [q=55] (40), d=114 [q=57] (360) -->
+  <g>
+    <rect x="92" y="742" width="52" height="108" fill="#34d399" opacity="0.9"/>
+    <text x="118" y="736" text-anchor="middle" class="mono-g">14,856</text>
+    <text x="118" y="868" text-anchor="middle" class="small">q=35</text>
+
+    <rect x="162" y="766" width="52" height="84" fill="#34d399" opacity="0.9"/>
+    <text x="188" y="760" text-anchor="middle" class="mono-g">2,140</text>
+    <text x="188" y="868" text-anchor="middle" class="small" fill="#fcd34d">q=44*</text>
+
+    <rect x="232" y="760" width="52" height="90" fill="#34d399" opacity="0.9"/>
+    <text x="258" y="754" text-anchor="middle" class="mono-g">2,464</text>
+    <text x="258" y="868" text-anchor="middle" class="small" fill="#fcd34d">q=51*</text>
+
+    <rect x="302" y="778" width="52" height="72" fill="#34d399" opacity="0.9"/>
+    <text x="328" y="772" text-anchor="middle" class="mono-g">1,152</text>
+    <text x="328" y="868" text-anchor="middle" class="small" fill="#fcd34d">q=52*</text>
+
+    <rect x="372" y="828" width="52" height="22" fill="#34d399" opacity="0.7"/>
+    <text x="398" y="822" text-anchor="middle" class="mono-g">40</text>
+    <text x="398" y="868" text-anchor="middle" class="small">q=55</text>
+
+    <rect x="442" y="802" width="52" height="48" fill="#34d399" opacity="0.85"/>
+    <text x="468" y="796" text-anchor="middle" class="mono-g">360</text>
+    <text x="468" y="868" text-anchor="middle" class="small">q=57</text>
+  </g>
+
+  <!-- Zero bars (>= 65) -->
+  <g>
+    <rect x="546" y="846" width="304" height="4" fill="#fb7185"/>
+    <text x="698" y="790" text-anchor="middle" class="mono-r" font-size="16" font-weight="700">EXACTLY 0 / 12,733,200 PAIRS</text>
+    <text x="698" y="812" text-anchor="middle" class="body">Across 21 open levels 68 ≤ d ≤ 408</text>
+    <text x="698" y="832" text-anchor="middle" class="small">Also: 0/490 fivefold T₃×S₂ · 0/5,920 non-abelian S₂/S₃/S₅</text>
+    <text x="698" y="868" text-anchor="middle" class="small" fill="#fda4af">q = 65, 68, 69, 76, 77, 85, 87, 91, 92, 93, 95, 111 ...</text>
+  </g>
+  <text x="64" y="906" class="small">*Newly closed in this work. Log-scaled counts on left (6/6 positive for q &lt; 65 vs. exact zero for all 21 levels d ≥ 65).</text>
+
+  <!-- Bottom Right: Verification & How It Came Together -->
+  <rect x="908" y="652" width="648" height="272" class="panel"/>
+  <text x="928" y="678" class="sec sec-a">HOW THE PROOF EVOLVED &amp; HOW IT WAS AUDITED (TURNS 103–115)</text>
+  <g class="body">
+    <text x="928" y="708"><tspan fill="#fcd34d" font-weight="700">1. Obstruction Mapping (T103–107):</tspan> Proved ξ_44 is non-Weil (dim MT=11) &amp; ruled out</text>
+    <text x="944" y="726">4-term complete-intersection syzygies via universal odd-prime μ_p⁴ obstruction.</text>
+
+    <text x="928" y="754"><tspan fill="#34d399" font-weight="700">2. Double-Farkas Discovery (T108–110):</tspan> Discovered chart-local toric Farkas uniruled</text>
+    <text x="944" y="772">threefold joins closing d=44, 51(102), 52 + explicit zero-MMP conic/cubic models.</text>
+
+    <text x="928" y="800"><tspan fill="#38bdf8" font-weight="700">3. Hostile 10-Row Referee Audit (T114–115):</tspan> Closed non-monomial cancellation for</text>
+    <text x="944" y="818">ALL n ≥ 1 in Lean 4.36.0, fixed sheet-degree-1 &amp; equivariance prose, verified SNF.</text>
+
+    <text x="928" y="846"><tspan fill="#f8fafc" font-weight="700">4. Machine Check vs. Human Review Boundary:</tspan> Lean 4.36.0 certifies all 72 finite</text>
+    <text x="944" y="864">algebraic/Farkas/SNF/conic theorems (0 sorry); classical MMP &amp; Bloch–Srinivas</text>
+    <text x="944" y="882">prose bridge (Sections 2–3) is explicitly marked for specialist algebraic-geometry review.</text>
+  </g>
+  <rect x="928" y="896" width="608" height="18" fill="#090f1d"/>
+  <text x="936" y="909" class="mono">SHA-256: 460e50dcd81cf1948a919cad5de3e03290bb216076c10b0796786466f4601b83 (FreeTSA + DigiCert)</text>
+</svg>

@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="1200" height="480">
+  <defs>
+    <style>
+      .bg { fill: #070b14; }
+      .box { fill: #0d1526; stroke: #274066; stroke-width: 1.6; }
+      .box-hi { fill: #0e1e33; stroke: #38bdf8; stroke-width: 2; }
+      .box-g { fill: #0b1f18; stroke: #34d399; stroke-width: 2; }
+      .box-a { fill: #1c160c; stroke: #f59e0b; stroke-width: 1.8; }
+      .title { font-family: "Georgia", serif; font-size: 22px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-family: "Segoe UI", sans-serif; font-size: 12.5px; fill: #94a3b8; }
+      .lbl { font-family: "Segoe UI", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; fill: #38bdf8;  }
+      .lbl-g { fill: #34d399; } .lbl-a { fill: #fbbf24; }
+      .h { font-family: "Georgia", serif; font-size: 16px; font-weight: 700; fill: #f1f5f9; }
+      .b { font-family: "Segoe UI", sans-serif; font-size: 12.5px; fill: #cbd5e1; }
+      .m { font-family: "Consolas", monospace; font-size: 12px; fill: #7dd3fc; }
+      .mg { font-family: "Consolas", monospace; font-size: 12px; fill: #6ee7b7; }
+      .ma { font-family: "Consolas", monospace; font-size: 12px; fill: #fcd34d; }
+      .arr { stroke: #38bdf8; stroke-width: 2.2; fill: none; marker-end: url(#ac); }
+      .arrg { stroke: #34d399; stroke-width: 2.2; fill: none; marker-end: url(#ag); }
+    </style>
+    <marker id="ac" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0,9 3.5,0 7" fill="#38bdf8"/></marker>
+    <marker id="ag" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto"><polygon points="0 0,9 3.5,0 7" fill="#34d399"/></marker>
+  </defs>
+  <rect class="bg" width="1200" height="480"/>
+  <text x="32" y="40" class="title">Technique 1 · Shioda–Katsura Broken Join &amp; Bloch–Srinivas Curve Descent</text>
+  <text x="32" y="62" class="sub">How a sixfold (3,3)-Hodge class on X_m⁶ splits into two uniruled threefolds and descends to Lefschetz (1,1) on a product of curves</text>
+  <line x1="32" y1="76" x2="1168" y2="76" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Node 1 -->
+  <rect x="32" y="100" width="248" height="162" class="box-a"/>
+  <text x="48" y="124" class="lbl lbl-a">1. SIXFOLD CLASS</text>
+  <text x="48" y="148" class="h">V(ξ) ⊂ H³˒³(X_m⁶, ℂ)</text>
+  <text x="48" y="172" class="b">8-tuple ξ = (a₀,…,a₇)</text>
+  <text x="48" y="190" class="b">Split 4+4 with non-zero</text>
+  <text x="48" y="208" class="b">bridge u₁+u₂ ≡ 0 (mod m):</text>
+  <text x="48" y="234" class="ma">u₁ = 31(44), 54(102), 39(52)</text>
+  <text x="48" y="252" class="ma">u₁ ≠ 0 ⇒ E-eigenspace = 0</text>
+
+  <path d="M 280 181 L 316 181" class="arr"/>
+
+  <!-- Node 2 -->
+  <rect x="322" y="100" width="276" height="162" class="box-hi"/>
+  <text x="338" y="124" class="lbl">2. BROKEN JOIN ψ̃*</text>
+  <text x="338" y="148" class="h">Bl_Z(X_m³ × X_m³) → X_m⁶</text>
+  <text x="338" y="172" class="m">[v·x₀:…:v·x₃ : ζ·u·y₀:…:ζ·u·y₃]</text>
+  <text x="338" y="194" class="b">• Degree m ⇒ ψ̃_* ∘ ψ̃* = m·id</text>
+  <text x="338" y="213" class="b">• μ_m⁵ × μ_m⁵ equivariant</text>
+  <text x="338" y="232" class="b">• Blowup Z = X_m²×X_m² killed</text>
+  <text x="338" y="251" class="mg">⇒ V(ξ) ≅ V(T₁) ⊗ V(T₂)</text>
+
+  <path d="M 598 181 L 634 181" class="arr"/>
+
+  <!-- Node 3 -->
+  <rect x="640" y="100" width="256" height="162" class="box"/>
+  <text x="656" y="124" class="lbl">3. QUOTIENT RESOLUTION</text>
+  <text x="656" y="148" class="h">T̃_i → T_i = X_m³ / K_i</text>
+  <text x="656" y="172" class="b">Finite quotient singularities:</text>
+  <text x="656" y="192" class="m">H³(T_i,ℚ) = H³(X_m³,ℚ)^{K_i}</text>
+  <text x="656" y="214" class="b">Resolve X_m³ ⇢ T̃_i via bl_i, π̃_i:</text>
+  <text x="656" y="234" class="mg">bl_{i,*} ∘ π̃_i* ∘ ρ_i* = incl</text>
+  <text x="656" y="252" class="b">⇒ V(T_i) ↪ H³(T̃_i, ℂ)</text>
+
+  <path d="M 896 181 L 932 181" class="arrg"/>
+
+  <!-- Node 4 -->
+  <rect x="938" y="100" width="230" height="162" class="box-g"/>
+  <text x="954" y="124" class="lbl lbl-g">4. UNIRULED ⇒ CURVES</text>
+  <text x="954" y="148" class="h">Bloch–Srinivas (1983)</text>
+  <text x="954" y="172" class="b">Both T̃₁, T̃₂ uniruled (κ=−∞)</text>
+  <text x="954" y="191" class="b">⇒ CH₀ supported on H_i</text>
+  <text x="954" y="213" class="mg">Γ_{i,*} : H¹(C_i)(−1) ↠ H³(T̃_i)</text>
+  <text x="954" y="234" class="b">Algebraic &amp; surjective via</text>
+  <text x="954" y="252" class="b">Hard Lefschetz + hyperplane</text>
+
+  <!-- Bottom return loop: Lefschetz (1,1) pushforward -->
+  <path d="M 1053 262 L 1053 312 L 156 312 L 156 268" class="arrg"/>
+  <rect x="218" y="290" width="764" height="156" class="box-g"/>
+  <text x="238" y="316" class="lbl lbl-g">5. LEFSCHETZ (1,1) LIFT &amp; ALGEBRAIC PUSHFORWARD BACK TO X_m⁶</text>
+  <text x="238" y="344" class="mg">H¹(C₁,ℚ) ⊗ H¹(C₂,ℚ)(−2)  ↠  H³(T̃₁,ℚ) ⊗ H³(T̃₂,ℚ)  ⊃  ⊕_t ρ₁*V(tT₁) ⊗ ρ₂*V(tT₂)</text>
+  <text x="238" y="368" class="b">• Semisimplicity of polarized ℚ-Hodge structures lifts the (3,3) orbit to H^{1,1}(C₁ × C₂, ℚ).</text>
+  <text x="238" y="388" class="b">• Lefschetz (1,1) theorem on the smooth projective surface C₁ × C₂ produces an algebraic 1-cycle Z ⊂ C₁ × C₂.</text>
+  <text x="238" y="408" class="b">• Pushforward ψ̃_* ∘ (bl₁×bl₂)_* ∘ (π̃₁×π̃₂)* ∘ (Γ₁×Γ₂)_*(Z) realizes V(ξ) ∈ CH³(X_m⁶)_ℚ.</text>
+  <text x="238" y="432" class="m">Independent Frobenius Jacobi-sum check: J(T₁)·J(T₂)/J(ξ) = +1 (F_89, ξ_44), +1 (F_307, ξ_51), −1 (F_53, ξ_52).</text>
+</svg>

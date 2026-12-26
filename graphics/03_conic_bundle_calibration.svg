@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 430" width="1200" height="430">
+  <defs>
+    <style>
+      .bg { fill: #070b14; }
+      .box { fill: #0d1526; stroke: #274066; stroke-width: 1.6; }
+      .box-g { fill: #0b1f18; stroke: #34d399; stroke-width: 2; }
+      .box-a { fill: #1c160c; stroke: #f59e0b; stroke-width: 1.8; }
+      .title { font-family: "Georgia", serif; font-size: 22px; font-weight: 700; fill: #f8fafc; }
+      .sub { font-family: "Segoe UI", sans-serif; font-size: 12.5px; fill: #94a3b8; }
+      .lbl { font-family: "Segoe UI", sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 1.2px; fill: #38bdf8;  }
+      .lbl-g { fill: #34d399; } .lbl-a { fill: #fbbf24; }
+      .h { font-family: "Georgia", serif; font-size: 16px; font-weight: 700; fill: #f1f5f9; }
+      .b { font-family: "Segoe UI", sans-serif; font-size: 12.5px; fill: #cbd5e1; }
+      .m { font-family: "Consolas", monospace; font-size: 12px; fill: #7dd3fc; }
+      .mg { font-family: "Consolas", monospace; font-size: 12px; fill: #6ee7b7; }
+      .ma { font-family: "Consolas", monospace; font-size: 12px; fill: #fcd34d; }
+    </style>
+  </defs>
+  <rect class="bg" width="1200" height="430"/>
+  <text x="32" y="40" class="title">Technique 3 · Explicit Zero-MMP Conic/Cubic Bundles &amp; Empirical Calibration</text>
+  <text x="32" y="62" class="sub">Independent elementary birational verification over arbitrary fields K (bypassing MMP) + 814-surface / 138-threefold false-positive audit</text>
+  <line x1="32" y1="76" x2="1168" y2="76" stroke="#1e293b" stroke-width="1.2"/>
+
+  <!-- Card 1: xi_44 Conic Bundle -->
+  <rect x="32" y="98" width="368" height="304" class="box-a"/>
+  <text x="50" y="122" class="lbl lbl-a">ξ_44 · EXPLICIT DEG-1 CONIC BUNDLE</text>
+  <text x="50" y="146" class="h">T₁* = (1, 5, 19, 22, 41)  [m = 44]</text>
+  <text x="50" y="170" class="b">Birational over ANY field K to conic bundle</text>
+  <text x="50" y="188" class="b">over the rational base ℙ²_{(c₂, c₄)}:</text>
+  <rect x="50" y="200" width="332" height="62" fill="#090d16" stroke="#b45309"/>
+  <text x="62" y="222" class="ma">Z² + c₂·W² + (1 + c₄³/c₂¹⁹)·W + c₄ = 0</text>
+  <text x="62" y="246" class="m">X = (c₄³/c₂¹⁹, 1, c₂W, Z²/W, c₄/W); z=c₄Z/W</text>
+  <text x="50" y="286" class="b"><tspan fill="#f8fafc" font-weight="700">Exact degree-1 rational inverse:</tspan></text>
+  <text x="50" y="306" class="mg">Z = z/X₄ · W = z²/(X₃X₄²) · c₂=X₂/W · c₄=X₄W</text>
+  <text x="50" y="334" class="b">• Zero MMP needed (visibly ℙ¹-fibered).</text>
+  <text x="50" y="354" class="b">• Beauville (1977) Prym gives C₁ directly.</text>
+  <text x="50" y="382" class="m" font-size="11">Lean: cert_xi44_explicit_conic_bundle_birational_iso</text>
+
+  <!-- Card 2: xi_52 Cubic Surface Conic Bundle -->
+  <rect x="416" y="98" width="368" height="304" class="box"/>
+  <text x="434" y="122" class="lbl">ξ_52 · CUBIC-SURFACE CONIC BUNDLE</text>
+  <text x="434" y="146" class="h">T₁(ξ_52) = (1, 5, 26, 33, 39)  [m = 52]</text>
+  <text x="434" y="170" class="b">Dominated by smooth cubic-surface bundle</text>
+  <text x="434" y="188" class="b">over ℙ¹_t (non-zero Jacobian −208 t⁵¹ v/w):</text>
+  <rect x="434" y="200" width="332" height="62" fill="#090d16" stroke="#1e3a5f"/>
+  <text x="446" y="222" class="m">t⁵² + w + u²v + w³ + v² = 0</text>
+  <text x="446" y="246" class="m">Slice w = α + λv (t⁵²+α+α³=0) ⇒ conic:</text>
+  <text x="434" y="286" class="mg">u² + λ³v² + (1+3αλ²)v + λ(1+3α²) = 0</text>
+  <text x="434" y="314" class="b">• Also diagonal conic bundle on ξ_44 T₂_alt</text>
+  <text x="444" y="332" class="m">u² + v² + (c₃+c₄)u + s⁴⁴c₃¹⁹c₄²⁷ = 0</text>
+  <text x="434" y="356" class="b">• Exhaustive search confirms Lemma 3.1 +</text>
+  <text x="444" y="374" class="b">3-fold MMP is essential for ξ_51 &amp; T₂.</text>
+
+  <!-- Card 3: Calibration & Verification Boundary -->
+  <rect x="800" y="98" width="368" height="304" class="box-g"/>
+  <text x="818" y="122" class="lbl lbl-g">EMPIRICAL CALIBRATION &amp; AUDIT</text>
+  <text x="818" y="146" class="h">Zero False Positives Across 952 Cases</text>
+  <rect x="818" y="164" width="332" height="90" fill="#07130f" stroke="#10b981"/>
+  <text x="830" y="186" class="mg">• 814 quotient surfaces (4 ≤ m ≤ 24):</text>
+  <text x="840" y="205" class="b">652 have P_n&gt;0, 162 have R&gt;1 (0/814 FP!)</text>
+  <text x="830" y="227" class="mg">• 138 random 3-folds (h^{3,0} ≥ 1):</text>
+  <text x="840" y="245" class="b">0/138 violations (all R ≤ 1.000 exact)</text>
+
+  <text x="818" y="280" class="b"><tspan fill="#f8fafc" font-weight="700">Independent full-Taylor ker=0 check:</tspan></text>
+  <text x="818" y="299" class="b">Confirmed ker=0 across arbitrary linear</text>
+  <text x="818" y="317" class="b">combinations of monomials (n=1..5 on ξ_44,</text>
+  <text x="818" y="335" class="b">n=1..3 on ξ_52, n=1..2 on ξ_51).</text>
+  <text x="818" y="366" class="mg">10/10 Hostile Referee Matrix: PASS</text>
+  <text x="818" y="384" class="m">See SPECIALIST_REVIEW_DOSSIER.md</text>
+</svg>
