@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "DRAFT (Pending Specialist Review): Broken-Join Conic-Bundle Approach to Fermat Varieties of Degree d < 65 (arXiv:2609.27301v2)"
+message: "DRAFT RESEARCH ARTIFACT — pending human algebraic-geometry referee review. Not a solution to the general Hodge Conjecture."
+type: software
+authors:
+  - family-names: Larkin
+    given-names: Sean
+date-released: "2026-12-26"
+license: CC-BY-4.0
+repository-code: "https://github.com/TheLarkInn/fermat-hodge-d-lt-65-draft"
